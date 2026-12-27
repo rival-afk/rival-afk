@@ -1,0 +1,635 @@
+{
+ "key": "e65ab969",
+ "stars": 2,
+ "contributions": 774,
+ "repos": 53,
+ "followers": 1,
+ "languages": [
+  [
+   "Kotlin",
+   2165649
+  ],
+  [
+   "Rust",
+   746113
+  ],
+  [
+   "Python",
+   734193
+  ],
+  [
+   "C++",
+   368691
+  ],
+  [
+   "JavaScript",
+   299103
+  ],
+  [
+   "Go",
+   273681
+  ],
+  [
+   "GDScript",
+   254884
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 20,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 10,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 7,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 6,
+  "longest": 20
+ },
+ "pins": [
+  {
+   "name": "Nolejje",
+   "url": "https://github.com/rival-afk/Nolejje",
+   "text": "Nolleje - новая ветвь развития электронных дневников",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Nolejje",
+   "url": "https://github.com/rival-afk/Nolejje",
+   "text": "Nolleje - новая ветвь развития электронных дневников",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "apex-bot",
+   "url": "https://github.com/rival-afk/apex-bot",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "rival-afk",
+   "url": "https://github.com/rival-afk/rival-afk",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "chess",
+   "url": "https://github.com/rival-afk/chess",
+   "text": "Sources of chess.rival-afk.com",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "fishtest",
+   "url": "https://github.com/rival-afk/fishtest",
+   "text": "idk",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "just-ms",
+   "url": "https://github.com/rival-afk/just-ms",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "rlog",
+   "url": "https://github.com/rival-afk/rlog",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "media",
+   "url": "https://github.com/rival-afk/media",
+   "text": "Auxio-Flavored Media3",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "kelv",
+   "url": "https://github.com/rival-afk/kelv",
+   "text": "kelv — Telegram planning/review bot for noxc",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "klyd",
+   "url": "https://github.com/rival-afk/klyd",
+   "text": "Klyd — монохромный музыкальный плеер на базе Auxio: папки /sdcard/Music как плейлисты, эквалайзер, темп и тон",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "rcx",
+   "url": "https://github.com/rival-afk/rcx",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "UACME-bin",
+   "url": "https://github.com/rival-afk/UACME-bin",
+   "text": "Defeating Windows User Account Control",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Squircle-Next",
+   "url": "https://github.com/rival-afk/Squircle-Next",
+   "text": "Squircle Next основан на Squircle CE",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "rival-mcps",
+   "url": "https://github.com/rival-afk/rival-mcps",
+   "text": "MCP servers for agents: browcp (browser), htcp (HTTP client), pycp (python)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "tgu-mcp",
+   "url": "https://github.com/rival-afk/tgu-mcp",
+   "text": "MCP-сервер поверх tgu: Telegram CLI как 20 инструментов для ИИ-агентов",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "noxc",
+   "url": "https://github.com/rival-afk/noxc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "eliby",
+   "url": "https://github.com/rival-afk/eliby",
+   "text": "e-Library By — разбор устройства мобильного приложения электронной библиотеки (анализ APK, только документация)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "swgp2-tool",
+   "url": "https://github.com/rival-afk/swgp2-tool",
+   "text": "Save file editor for Super Woden GP 2 (decrypt/edit/backup/re-encrypt .sav)",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "esp.dll",
+   "url": "https://github.com/rival-afk/esp.dll",
+   "text": "Игра для НДТП",
+   "fork": false,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "grim",
+   "url": "https://github.com/rival-afk/grim",
+   "text": "GRIM — Guardian of RAM in Termux: OOM-killer на чистом Rust для Termux. Убивает тяжёлые «молчащие» процессы, пока они не повесили телефон. Termux:Boot, denylist для ботов, nice=-20, без root и без внешних крейтов.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "android",
+    "bots-protection",
+    "oom",
+    "oom-killer",
+    "rust",
+    "termux",
+    "termux-boot",
+    "watchdog"
+   ]
+  },
+  {
+   "name": "balance-env",
+   "url": "https://github.com/rival-afk/balance-env",
+   "text": "Headless Balance double-pendulum-on-cart environment for neural network training. 1:1 port of the Godot game's physics (sympy-derived Lagrangian, rayon batch stepping, PyO3 module).",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "balance",
+   "url": "https://github.com/rival-afk/balance",
+   "text": "Balance - pole-balance platform game in Godot 4.7. HTTP API for RL training, swarm mode, assist levels 0-4",
+   "fork": false,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "rocket-landing",
+   "url": "https://github.com/rival-afk/rocket-landing",
+   "text": "Rocket Landing — детерминированная аркада: ракета против бесконечной процедурной пещеры. HTTP API для обучения нейросети, TAS-поиск идеального забега (GPU+CPU), сборки под Windows/Linux/Android. Godot 4.7",
+   "fork": false,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": [
+    "arcade",
+    "game",
+    "godot",
+    "reinforcement-learning",
+    "tas"
+   ]
+  },
+  {
+   "name": "dls",
+   "url": "https://github.com/rival-afk/dls",
+   "text": "ytd / ttd / scd — загрузчики YouTube Music, TikTok и SoundCloud для терминала",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "termux-app",
+   "url": "https://github.com/rival-afk/termux-app",
+   "text": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ikt-bot",
+   "url": "https://github.com/rival-afk/ikt-bot",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "tgu",
+   "url": "https://github.com/rival-afk/tgu",
+   "text": "Удобный CLI-клиент Telegram для Termux/Linux на базе Telethon — один файл",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "nolejje-go",
+   "url": "https://github.com/rival-afk/nolejje-go",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "opencode-utils",
+   "url": "https://github.com/rival-afk/opencode-utils",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "compile-abc",
+   "url": "https://github.com/rival-afk/compile-abc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Yacc",
+   "topics": []
+  },
+  {
+   "name": "openleet",
+   "url": "https://github.com/rival-afk/openleet",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "vgribai",
+   "url": "https://github.com/rival-afk/vgribai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "coffein",
+   "url": "https://github.com/rival-afk/coffein",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "lively-shaders",
+   "url": "https://github.com/rival-afk/lively-shaders",
+   "text": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "rr-rotation",
+   "url": "https://github.com/rival-afk/rr-rotation",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mineflayer",
+   "url": "https://github.com/rival-afk/mineflayer",
+   "text": "Create Minecraft bots with a powerful, stable, and high level JavaScript API.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "lightly",
+   "url": "https://github.com/rival-afk/lightly",
+   "text": "Lightweight telegram client",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "superask",
+   "url": "https://github.com/rival-afk/superask",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "xpace",
+   "url": "https://github.com/rival-afk/xpace",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "vlkxn",
+   "url": "https://github.com/rival-afk/vlkxn",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "terminal-utils",
+   "url": "https://github.com/rival-afk/terminal-utils",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "opencode-ext",
+   "url": "https://github.com/rival-afk/opencode-ext",
+   "text": "The fork of OpenCode with plugins",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "pcfetch",
+   "url": "https://github.com/rival-afk/pcfetch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "framify",
+   "url": "https://github.com/rival-afk/framify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "extera",
+   "url": "https://github.com/rival-afk/extera",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "game-duel",
+   "url": "https://github.com/rival-afk/game-duel",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "casino-bot",
+   "url": "https://github.com/rival-afk/casino-bot",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "nulls-docs",
+   "url": "https://github.com/rival-afk/nulls-docs",
+   "text": "translated and supplemented by itz_rival",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "my-dns",
+   "url": "https://github.com/rival-afk/my-dns",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "tests",
+   "url": "https://github.com/rival-afk/tests",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MBR-Modrinth-Better-Return-",
+   "url": "https://github.com/rival-afk/MBR-Modrinth-Better-Return-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "diary",
+   "url": "https://github.com/rival-afk/diary",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "FomTime",
+   "url": "https://github.com/rival-afk/FomTime",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
